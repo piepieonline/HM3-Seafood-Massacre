@@ -1,5 +1,5 @@
 {
-    "version": "1.1.6",
-    "changelog": "- Improves NPC navigation (by AtomicForce)\n- Updates Accent Overhaul files (incl Bruce Lee voice)\n- Updates day ToD to use correct dry materials (matching Random ToDs and FV)\n- Removes warnings from Peacock Plugin",
-    "url": "https://github.com/piepieonline/HM3-Seafood-Massacre/releases/download/1.1.6/Chongqing.Noodle.Massacre.1.1.6.zip"
+    "version": "1.1.8",
+    "changelog": "- Daytime ground should no longer be invisible (again)\n- Fixes VR not working in Peacock Daytime contract (Untested)\n- Amends name of Sniper NPC to be in line with Pinyin spelling (visible only in SDK or Freelancer Variations)",
+    "url": "https://github.com/piepieonline/HM3-Seafood-Massacre/releases/download/1.1.8/Chongqing.Noodle.Massacre.1.1.8.zip"
 }
