@@ -679,7 +679,7 @@ const contracts = [
                 "Quality": "base",
                 "Bricks": [
                     "assembly:/_pro/Scenes/Bricks/vr_setup.brick",
-                    "assembly:/_pro/scenes/missions/wet/vr_overrides_rat_noodle.brick",
+                    "assembly:/_pro/scenes/missions/wet/vr_overrides_rat_ruddy.brick",
                     "assembly:/_pro/scenes/missions/Wet/vr_overrides_ps4perf.brick"
                 ]
             },
@@ -687,7 +687,7 @@ const contracts = [
                 "Quality": "better",
                 "Bricks": [
                     "assembly:/_pro/Scenes/Bricks/vr_setup.brick",
-                    "assembly:/_pro/scenes/missions/wet/vr_overrides_rat_noodle.brick"
+                    "assembly:/_pro/scenes/missions/wet/vr_overrides_rat_ruddy.brick"
                 ]
             }
         ],

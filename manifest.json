@@ -1,5 +1,5 @@
 {
-	"version": "1.1.6",
+	"version": "1.1.8",
 	"id": "KevinRudd.SeafoodMassacre",
 	"name": "Chongqing Noodle Massacre",
 	"dependencies": [
@@ -110,6 +110,10 @@
 	},{
 		"runtimeID": "0005DEA28E52DD52",
 		"comment": "[assembly:/_pro/environment/materials/generic/ground/asphalt_road_3mat_blend_a_fox.mi].pc_mi",
+		"toChunk": 1
+	},{
+		"runtimeID": "00D9AD4F48B782DD",
+		"comment": "[assembly:/_pro/environment/materials/generic/floor/floor_tiles_ceramic_b_2mat_blend_fox.mi].pc_mi",
 		"toChunk": 1
 	},{
 		"runtimeID": "005AE425EA693930",
