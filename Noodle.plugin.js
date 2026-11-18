@@ -722,11 +722,13 @@ const contracts = [
     }
 ]
 
-module.exports = function NoodlePlugin(controller) {
-    if (!controller.smf.modIsInstalled("KevinRudd.SeafoodMassacre")) {
-        log(LogLevel.ERROR, "[Noodle] You require the Simple Mod Framework mod to use this! Find it on the Nexus page!")
-        return
-    }
+    module.exports = function NoodlePlugin(controller) {
+	controller.hooks.onUserLogin.tap("Chongqing Noddle Massacre", async (version, userId) => {
+		if (!controller.smf.modEnabledForUser(userId, `KevinRudd.SeafoodMassacre@1.1.8`)) {
+			log(LogLevel.ERROR, "[Chongqing Noodle Massacre] Mod currently not deployed, please deploy it in SMF.")
+			return
+		}
+    })
 
     controller.configManager.configs.Entrances["assembly:/_pro/scenes/missions/wet/scene_noodle.entity"] = [
         "d497ce5a-011e-4b40-9d69-341cc8141120",
