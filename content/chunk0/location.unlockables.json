@@ -1,0 +1,38 @@
+{
+   "LOCATION_WET_NOODLE": {
+		"Guid": "ea59fe4e-9aed-4667-b59f-695c7e33bf30",
+		"Type": "location",
+		"Subtype": "sublocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"ParentLocation": "LOCATION_PARENT_WET",
+			"Icon": "images/locations/LOCATION_WET/wet_tile.jpg",
+            "Background": "images/noodle/background_noodle.jpg",
+            "LockedIcon": "images/locations/LOCATION_WET/wet_tile_unreleased.jpg",
+            "DlcImage": "images/livetile/dlc/Tile_Location_wet.jpg",
+            "DlcName": "GAME_STORE_METADATA_S3_DLC_LOCATION_WET_TITLE",
+            "IsLocked": false,
+            "UpcomingContent": false,
+            "UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+            "Order": 2,
+            "LimitedLoadout": false,
+            "ProgressionKey": "LOCATION_WET",
+            "Season": 3,
+			"CreateContractId": "964fd95c-789c-412c-bff5-17d276a92831",
+			"HideProgression": false,
+			"RequiredResources": [
+				"[assembly:/_pro/scenes/missions/wet/scene_noodle.entity].entitytemplate"
+			],
+			"Entitlements": [
+				"LOCATION_WET"
+			]
+		},
+		"DisplayNameLocKey": "UI_CONTRACT_NOODLE_NIGHT"
+	}
+}

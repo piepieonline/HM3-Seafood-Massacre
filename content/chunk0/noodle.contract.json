@@ -436,7 +436,7 @@
         "Id": "a8036782-de0a-4353-b522-0ab7a384badc",
         "IsPublished": true,
         "LastUpdate": "2015-03-10T12:00:00.551Z",
-        "Location": "LOCATION_WET_RAT",
+        "Location": "LOCATION_WET_NOODLE",
         "Release": "2.0.x",
         "ScenePath": "assembly:/_pro/scenes/missions/wet/scene_noodle.entity",
         "Type": "flashback",
@@ -450,7 +450,7 @@
     "SMF": {
         "destinations": {
             "addToDestinations": true,
-            "peacockIntegration": false,
+            "peacockIntegration": true,
             "narrativeContext": "Mission"
         }
     }

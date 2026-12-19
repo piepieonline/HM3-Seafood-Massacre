@@ -1,0 +1,135 @@
+{
+	"tempHash": "00C5B3C00E690EE1",
+	"tbluHash": "0000587C8004DABF",
+	"rootEntity": "dbe31d8b269d9e17",
+	"entities": {
+		"1dd526648b8dc990": {
+			"parent": "6051217c5a972faf",
+			"name": "0",
+			"factory": "[modules:/zoutfitvariation.class].pc_entitytype",
+			"blueprint": "[modules:/zoutfitvariation.class].pc_entityblueprint",
+			"properties": {
+				"m_Outfit": {
+					"type": "ZRuntimeResourceID",
+					"value": "[assembly:/_pro/characters/templates/rat/char_rat_unique.template?/outfit_bluelotus_actor_v0.entitytemplate].pc_entitytemplate"
+				}
+			}
+		},
+		"823c4b7d9f489063": {
+			"parent": "b9599d249e89de54",
+			"name": "Var0",
+			"factory": "[modules:/zoutfitvariation.class].pc_entitytype",
+			"blueprint": "[modules:/zoutfitvariation.class].pc_entityblueprint"
+		},
+		"ff2e13419e29d0b2": {
+			"parent": "391645991db86c05",
+			"name": "Var0",
+			"factory": "[modules:/zoutfitvariation.class].pc_entitytype",
+			"blueprint": "[modules:/zoutfitvariation.class].pc_entityblueprint",
+			"properties": {}
+		},
+		"dbe31d8b269d9e17": {
+			"parent": null,
+			"name": "CHARSET_BlueLotus",
+			"factory": "[modules:/zoutfitvariationcollection.class].pc_entitytype",
+			"blueprint": "[modules:/zoutfitvariationcollection.class].pc_entityblueprint",
+			"properties": {
+				"m_aCharacters": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"6051217c5a972faf",
+						"8e7890fc6fa38d9b",
+						"391645991db86c05",
+						"9ad0c7d07af93cb5",
+						"b9599d249e89de54"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"9ad0c7d07af93cb5": {
+			"parent": "dbe31d8b269d9e17",
+			"name": "HeroB",
+			"factory": "[modules:/zcharsetcharactertype.class].pc_entitytype",
+			"blueprint": "[modules:/zcharsetcharactertype.class].pc_entityblueprint",
+			"properties": {
+				"m_aVariations": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["a1721e4126701f03"],
+					"postInit": true
+				}
+			}
+		},
+		"6051217c5a972faf": {
+			"parent": "dbe31d8b269d9e17",
+			"name": "Actor",
+			"factory": "[modules:/zcharsetcharactertype.class].pc_entitytype",
+			"blueprint": "[modules:/zcharsetcharactertype.class].pc_entityblueprint",
+			"properties": {
+				"m_aVariations": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["1dd526648b8dc990"]
+				}
+			}
+		},
+		"8081ad013abb189d": {
+			"parent": "8e7890fc6fa38d9b",
+			"name": "Var0",
+			"factory": "[modules:/zoutfitvariation.class].pc_entitytype",
+			"blueprint": "[modules:/zoutfitvariation.class].pc_entityblueprint",
+			"properties": {}
+		},
+		"8e7890fc6fa38d9b": {
+			"parent": "dbe31d8b269d9e17",
+			"name": "Nude",
+			"factory": "[modules:/zcharsetcharactertype.class].pc_entitytype",
+			"blueprint": "[modules:/zcharsetcharactertype.class].pc_entityblueprint",
+			"properties": {
+				"m_aVariations": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["8081ad013abb189d"]
+				}
+			}
+		},
+		"b9599d249e89de54": {
+			"parent": "dbe31d8b269d9e17",
+			"name": "HeroC",
+			"factory": "[modules:/zcharsetcharactertype.class].pc_entitytype",
+			"blueprint": "[modules:/zcharsetcharactertype.class].pc_entityblueprint",
+			"properties": {
+				"m_aVariations": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["823c4b7d9f489063"]
+				}
+			}
+		},
+		"391645991db86c05": {
+			"parent": "dbe31d8b269d9e17",
+			"name": "HeroA",
+			"factory": "[modules:/zcharsetcharactertype.class].pc_entitytype",
+			"blueprint": "[modules:/zcharsetcharactertype.class].pc_entityblueprint",
+			"properties": {
+				"m_aVariations": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["ff2e13419e29d0b2"]
+				}
+			}
+		},
+		"a1721e4126701f03": {
+			"parent": "9ad0c7d07af93cb5",
+			"name": "Var0",
+			"factory": "[modules:/zoutfitvariation.class].pc_entitytype",
+			"blueprint": "[modules:/zoutfitvariation.class].pc_entityblueprint"
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

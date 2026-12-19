@@ -1,11 +1,14 @@
 {
-	"version": "1.2.0",
+	"version": "1.2.1",
 	"id": "KevinRudd.SeafoodMassacre",
 	"name": "Chongqing Noodle Massacre",
 	"dependencies": [
-		"00AE34EB206E2FF4","0084DFE53AE76C1F","00F49076916070B5","0020C901B2E4B3ED","00D4993FF3D4CE2A","00229E1C4B60679F","0045CB8C70A17521","00F3286718194013","0044356984A66021","000F8B4F5B8902FF","00546EF49CC05DD1","0021646D7874F2A5","0020E19AE4C26AD1","00AD57CC5D85E92F","0027EDC4FAF48579","001147744AF1F5D3","0022B6A7DE3C2B71","002213FD7FFF2F57","00F5D3E795BE741E","00546CDEB4C985FE","00BBAEDF15366BB5","00CC38AA092A6FAA","006EE2E2D2412887","00BCB2B0C3219259","008E755A2A4FF385","008B0A4F4FCA8E3F","007D7BD3E9CEE479","00161ECFA6ADD670",{
+		"00546EF49CC05DD1","00AD57CC5D85E92F","0027EDC4FAF48579","001147744AF1F5D3","0022B6A7DE3C2B71","002213FD7FFF2F57","00F5D3E795BE741E","00546CDEB4C985FE","00BBAEDF15366BB5","00CC38AA092A6FAA","006EE2E2D2412887","00BCB2B0C3219259","008E755A2A4FF385","008B0A4F4FCA8E3F","007D7BD3E9CEE479","00161ECFA6ADD670",{
 		"runtimeID": "0071DA1DB35A2675",
 		"portFromChunk1": true
+	},{
+		"runtimeID": "001B906C16802A09",
+		"toChunk": 6
 	},{
 		"runtimeID": "0024F1CAAB79A762",
 		"toChunk": 6
@@ -115,22 +118,6 @@
 		"runtimeID": "00D9AD4F48B782DD",
 		"comment": "[assembly:/_pro/environment/materials/generic/floor/floor_tiles_ceramic_b_2mat_blend_fox.mi].pc_mi",
 		"toChunk": 1
-	},{
-		"runtimeID": "005AE425EA693930",
-		"comment": "DianerLine for HKThemes",
-		"toChunk": 6
-	},{
-		"runtimeID": "00A49FCD593D08D8",
-		"comment": "DianerLine for StreetsofHK",
-		"toChunk": 6
-	},{
-		"runtimeID": "00483F3519B04A0C",
-		"comment": "DianerLine for HKUnderground",
-		"toChunk": 6
-	},{
-		"runtimeID": "00B9BE1FB0FF0050",
-		"comment": "DianerLine for 47D",
-		"toChunk": 6
 	}],
 	"blobsFolders": ["blobs"],
 	"description": "Recreation of The Seafood Massacre/Massacre at Cheung Cheu Fish Restaurant in H3's Chongqing. Has Contracts (Night) and Codename 47 (Day) versions",
@@ -156,7 +143,8 @@
 			"path": "[assembly:/_pro/scenes/missions/wet/vr_overrides_rat_noodle.brick].entitytype"
 		  }
 	  ],
-	  "options": [{
+	  "options": [
+        {
 		"name": "Normal soundtrack",
 		"tooltip": "Plays WoA soundtrack from Niels bye Nielsen",
 		"type": "select",
@@ -193,6 +181,9 @@
 		}],
 	  "localisation": {
 		 "english": {
+        "UI_LOCATION_WET_NOODLE_TITLE": "Chongqing Noodle Massacre", 
+        "UI_LOCATION_WET_NOODLE_CITY": "Chongqing", 
+        "UI_LOCATION_WET_NOODLE_COUNTRY": "People's Republic of China", 
         "UI_CONTRACT_NOODLE_NIGHT": "The Noodle Massacre",
         "UI_CONTRACT_NOODLE_DAY": "Massacre At The Chongqing Noodle Restaurant",
         "UI_NOODLE_DAY_BRIEFING": "The meeting will take place at the Chongqing Noodle Restaurant, which is located on neutral ground. Taking out the Chief of Police in this place will expand the conflict and lift the police protection of Lee Hong.\n\nYou must therefore make sure that any survivors or witnesses believe that Lee Hong instigated the killing. Dressing up as a Red Dragon member could do the trick.\n\nLeave a Red Dragon Amulet inside the restaurant in order to further incriminate Lee Hong's triad. Lee Hong's negotiator will be carrying an amulet you can use.",
@@ -224,6 +215,9 @@
         "UI_NOODLE_WITNESSESOBJECTIVE_DISPLAY": "Eliminate all witnesses"
     },
     "french": {
+        "UI_LOCATION_WET_NOODLE_TITLE": "Massacre au restaurant de nouilles de Chongqing", 
+        "UI_LOCATION_WET_NOODLE_CITY": "Chongqing", 
+        "UI_LOCATION_WET_NOODLE_COUNTRY": "République populaire de Chine", 
         "UI_CONTRACT_NOODLE_NIGHT": "Le Massacre des Nouilles",
         "UI_CONTRACT_NOODLE_DAY": "Massacre au Restaurant de Nouilles de Chongqing",
         "UI_NOODLE_DAY_BRIEFING": "La réunion aura lieu au restaurant de nouilles de Chongqing, situé sur un terrain neutre. Éliminer le chef de la police dans cet endroit va élargir le conflit et lever la protection policière de Lee Hong.\n\nVous devez donc vous assurer que tout survivant ou témoin croit que Lee Hong a provoqué le meurtre. Se déguiser en membre du Dragon Rouge pourrait faire l’affaire. \n\nLaissez une amulette du Dragon Rouge à l’intérieur du restaurant afin d’incriminer davantage la triade de Lee Hong. Le négociateur de Lee Hong portera une amulette que vous pourriez utiliser.",
@@ -255,6 +249,9 @@
         "UI_NOODLE_WITNESSESOBJECTIVE_DISPLAY": "Eliminez tous les témoins"
     },
     "italian": {
+        "UI_LOCATION_WET_NOODLE_TITLE": "Il massacro del ristorante di noodle di Chongqing", 
+        "UI_LOCATION_WET_NOODLE_CITY": "Chongqing", 
+        "UI_LOCATION_WET_NOODLE_COUNTRY": "Repubblica Popolare Cinese", 
         "UI_CONTRACT_NOODLE_NIGHT": "Il massacro di Noodle",
         "UI_CONTRACT_NOODLE_DAY": "Massacro al ristorante di noodle di Chongqing",
         "UI_NOODLE_DAY_BRIEFING": "L'incontro si svolgerà presso il Chongqing Noodle Restaurant, che si trova su un terreno neutro. Far fuori il capo della polizia in questo posto espanderà il conflitto e solleverà la protezione della polizia di Lee Hong. n nYou deve quindi assicurarsi che tutti i sopravvissuti o testimoni credono che Lee Hong istigato l'uccisione. Vestirsi come un membro del Drago Rosso potrebbe fare il trucco. n nLeave un amuleto del drago rosso all'interno del ristorante al fine di incriminare ulteriormente la triade di Lee Hong. Il negoziatore di Lee Hong avrà un amuleto che può usare.",
@@ -283,6 +280,9 @@
         "UI_NOODLE_WITNESSESOBJECTIVE_DISPLAY": "Elimina tutti i testimoni"
     },
     "german": {
+        "UI_LOCATION_WET_NOODLE_TITLE": "Das Massaker im Chongqing-Nudelrestaurant", 
+        "UI_LOCATION_WET_NOODLE_CITY": "Chongqing", 
+        "UI_LOCATION_WET_NOODLE_COUNTRY": "Volksrepublik China", 
         "UI_CONTRACT_NOODLE_NIGHT": "The Noodle Massaker",
         "UI_CONTRACT_NOODLE_DAY": "Massaker im Chongqing Noodle Restaurant",
         "UI_NOODLE_DAY_BRIEFING": "Das Treffen findet im Chongqing Noodle Restaurant statt, das sich auf neutralem Boden befindet. Das Ausschalten des Polizeichefs an diesem Ort wird den Konflikt ausweiten und den Polizeischutz von Lee Hong aufheben. Sie müssen daher sicherstellen, dass alle Überlebenden oder Zeugen glauben, dass Lee Hong den Mord angestiftet hat. Sich als Red Dragon Mitglied zu verkleiden, könnte den Trick tun. Im Inneren des Restaurants könnt ihr ein Rotes Drachenamulett erhalten, um Lee Hongs Triade weiter zu belasten. Lee Hongs Unterhändler wird ein Amulett tragen, das Sie benutzen können.",
@@ -311,6 +311,9 @@
         "UI_NOODLE_WITNESSESOBJECTIVE_DISPLAY": "Eliminieren Sie alle Zeugen"
     },
     "spanish": {
+        "UI_LOCATION_WET_NOODLE_TITLE": "La masacre del restaurante de fideos de Chongqing", 
+        "UI_LOCATION_WET_NOODLE_CITY": "Chongqing", 
+        "UI_LOCATION_WET_NOODLE_COUNTRY": "República Popular China", 
         "UI_CONTRACT_NOODLE_NIGHT": "La masacre de los fideos",
         "UI_CONTRACT_NOODLE_DAY": "Masacre en el restaurante de fideos Chongqing",
         "UI_NOODLE_DAY_BRIEFING": "La reunión tendrá lugar en el restaurante Chongqing Noodle, que se encuentra en un terreno neutral. Sacar al Jefe de Policía en este lugar expandirá el conflicto y levantará la protección policial de Lee Hong.Por lo tanto, debe asegurarse de que cualquier sobreviviente o testigo crea que Lee Hong instigó el asesinato. Vestirse como un miembro del Dragón Rojo podría hacer el truco. n nLeave un Dragón Rojo Amuleto dentro del restaurante con el fin de incriminar aún más a la triada de Lee Hong. El negociador de Lee Hong llevará un amuleto que puedes usar.",
@@ -339,6 +342,9 @@
         "UI_NOODLE_WITNESSESOBJECTIVE_DISPLAY": "Elimina a todos los testigos"
     },
     "russian": {
+        "UI_LOCATION_WET_NOODLE_TITLE": "Резня в лапшичной Чунцина", 
+        "UI_LOCATION_WET_NOODLE_CITY": "Чунцин", 
+        "UI_LOCATION_WET_NOODLE_COUNTRY": "Китайская Народная Республика", 
         "UI_CONTRACT_NOODLE_NIGHT": "Резня в лапшичном ресторане",
         "UI_CONTRACT_NOODLE_DAY": "Резня в лапшичном ресторане Чунцина",
         "UI_NOODLE_DAY_BRIEFING": "Встреча состоится в ресторане «Лапша Чунцина», находящимся на нейтральной территории. Смерть главы полиции снимет неприкосновленность с Ли Хонга и усугубит конфликт. Соответственно, необходимо убедиться, что любые свидетели и очевидцы будут считать Ли Хонга виноватым в убийстве. Для этого необходимо замаскироваться под представителя Красного Дракона. \n\nОставьте амулет Красного Дракона в ресторане, дабы подставить триаду Ли Хонга. Его можно найти у его переговорщика.",
@@ -370,6 +376,9 @@
         "UI_NOODLE_WITNESSESOBJECTIVE_DISPLAY": "Устранить всех свидетелей"
     },
     "chineseSimplified": {
+        "UI_LOCATION_WET_NOODLE_TITLE": "重庆面馆大屠杀", 
+        "UI_LOCATION_WET_NOODLE_CITY": "重庆", 
+        "UI_LOCATION_WET_NOODLE_COUNTRY": "中华人民共和国", 
         "UI_CONTRACT_NOODLE_NIGHT": "面馆惨案",
         "UI_CONTRACT_NOODLE_DAY": " 重庆面馆惨案",
         "UI_NOODLE_DAY_BRIEFING": "会面将在位于中立地的一家重庆面馆举行. 在这里解决掉警察局长将扩大冲突，并解除警方对李洪的保护\n\n 为此，你必须确保任何目击者都相信是李洪主导了这起谋杀，因此你必须装扮成红龙帮成员. \n\n 在面馆内留下一个红龙护身符，以进一步指控李洪的帮派. 李洪的谈判代表身上应该有一个可以为你所用",
@@ -400,6 +409,9 @@
         "UI_NOODLE_WITNESSESOBJECTIVE_DISPLAY": "消灭所有目击者"
     },
     "chineseTraditional": {
+        "UI_LOCATION_WET_NOODLE_TITLE": "重慶麵館大屠殺", 
+        "UI_LOCATION_WET_NOODLE_CITY": "重慶", 
+        "UI_LOCATION_WET_NOODLE_COUNTRY": "中華人民共和國", 
         "UI_CONTRACT_NOODLE_NIGHT": "面馆惨案",
         "UI_CONTRACT_NOODLE_DAY": " 重庆面馆惨案",
         "UI_NOODLE_DAY_BRIEFING": "会面将在位于中立地的一家重庆面馆举行. 在这里解决掉警察局长将扩大冲突，并解除警方对李洪的保护\n\n 为此，你必须确保任何目击者都相信是李洪主导了这起谋杀，因此你必须装扮成红龙帮成员. \n\n 在面馆内留下一个红龙护身符，以进一步指控李洪的帮派. 李洪的谈判代表身上应该有一个可以为你所用",
@@ -427,6 +439,9 @@
         "UI_NOODLE_WITNESSESOBJECTIVE_DISPLAY": "消滅所有目擊者"
     },
     "japanese": {
+        "UI_LOCATION_WET_NOODLE_TITLE": "重慶ヌードル店の大虐殺", 
+        "UI_LOCATION_WET_NOODLE_CITY": "重慶", 
+        "UI_LOCATION_WET_NOODLE_COUNTRY": "中華人民共和国", 
         "UI_CONTRACT_NOODLE_NIGHT": "ヌードル・マッカもあります",
         "UI_CONTRACT_NOODLE_DAY": "では、マッカーレが訪れます",
         "UI_NOODLE_DAY_BRIEFING": "会議は、ニュートラルグラウンドにある重慶ヌードルレストランで開催されます。 この場で警察本部長を出ることで、紛争が拡大し、李洪（イ・ホン）の警察の保護が強化されます。\n\nそのため、遺族や目撃者が李洪（イ・ホン）が殺害を起こしたと信じていることを確認しなければなりません。 レッドドラゴンのメンバーとして着服すると、このトリックを取ることができます。\n\nレストラン内でレッドドラゴンのアミュレットを付けて、リー・ホンのトライアドをさらに思い込みます。 李ホン氏の交渉担当者は、利用できるようにする予定である。",
@@ -454,7 +469,7 @@
         "UI_NOODLE_WITNESSESOBJECTIVE_TEXT": "こちらの筋書きに異を唱える者がいないよう、目撃者を一人も生かしておくな",
         "UI_NOODLE_WITNESSESOBJECTIVE_DISPLAY": "目撃者を全員排除する"
     }
-	},
+      },
 	"frameworkVersion": "2.2.0",
 	"updateCheck": "https://raw.githubusercontent.com/piepieonline/HM3-Seafood-Massacre/main/version.json"
 }

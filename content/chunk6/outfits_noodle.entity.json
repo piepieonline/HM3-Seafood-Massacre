@@ -240,9 +240,9 @@
 		},
 		"abcd1c164b56b2b4": {
 			"parent": "abcd75486f003950",
-			"name": "CHARSET_MansionStaff_Male_Blue",
-			"factory": "009FF32BAC2FE94D",
-			"blueprint": "00CB9732EB6AE471"
+			"name": "CHARSET_Bartender_Male_Blue",
+			"factory": "[assembly:/_pro/characters/templates/workers/service.template?/charset_bartender_male_blue.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/workers/service.template?/charset_bartender_male_blue.entitytemplate].pc_entityblueprint"
 		},
 		"abcd8d0d6a95d880": {
 			"parent": "abcd75486f003950",
@@ -448,7 +448,7 @@
 		},
 		"abcde7ae0a3c1944": {
 			"parent": "346cf92dc15d35ea",
-			"name": "Noodle_BlueNegotiator",
+			"name": "Noodle_BlueLotus",
 			"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
 			"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
 			"properties": {
@@ -536,8 +536,8 @@
 		"abcdf03ffd22a418": {
 			"parent": "abcde7ae0a3c1944",
 			"name": "CHARSET_BlueLotus",
-			"factory": "00F360478652B519",
-			"blueprint": "0032B0463C50EA80"
+			"factory": "[assembly:/_pro/characters/templates/rat/char_rat_unique.template?/charset_bluelotus.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/rat/char_rat_unique.template?/charset_bluelotus.entitytemplate].pc_entityblueprint"
 		},
 		"abcdbbbc74957c97": {
 			"parent": "abcde7ae0a3c1944",
