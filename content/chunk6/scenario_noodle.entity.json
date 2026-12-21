@@ -1847,7 +1847,6 @@
 						"abcd87f76dc406b4",
 						"abcd9e28d0600b57"
 					],
-					"GetIndex": ["abcda7442c4c0041"],
 					"Trigger": [
 						{
 							"ref": "24dea8f047925ff5",
@@ -12244,32 +12243,6 @@
 				"AudioVolumetricGeom": ["fffffffffffffffe"]
 			}
 		},
-		"abcda7442c4c0041": {
-			"parent": "abcd4920c9e3168a",
-			"name": "zmultiparentspatialentity",
-			"factory": "[modules:/zmultiparentspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zmultiparentspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aParents": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"abcd2f9e5cd26d86",
-						"abcdd93f81a40b6e",
-						"abcd41fab86146ef",
-						"abcd89c29fec4fff",
-						"abcd07c7f9a604bb",
-						"abcdacf636661ea5",
-						"abcd4971723920df",
-						"abcd59f0b36c00fe",
-						"abcd7de565126adf",
-						"abcd398fcefbe1ab",
-						"abcd81e4c4cc9aa7",
-						"abcd1d4b21163a1a",
-						"abcd2f712dc5526b"
-					]
-				}
-			}
-		},
 		"abcd849f8adfe24a": {
 			"parent": "abcd3d75ab220097",
 			"name": "lamp_strip_light_single_Cables_00",
@@ -20176,15 +20149,6 @@
 				}
 			}
 		},
-		"05784b1d08bfad93": {
-			"parent": {
-				"ref": "0174785dc1660f00",
-				"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_rat.brick].pc_entitytype"
-			},
-			"name": "Object Keeps",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
 		"abcd047bb062c85b": {
 			"parent": "abcd806836ccef1f",
 			"name": "ActorProxy",
@@ -21320,6 +21284,12 @@
 					"postInit": true
 				}
 			}
+		},
+		"cafedeea1808193c": {
+			"parent": "fffffffffffffffe",
+			"name": "Sound",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		}
 	},
 	"propertyOverrides": [
@@ -24703,7 +24673,7 @@
 				"m_pMainEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "00941F88025A1970",
+						"resource": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/smoothsnake/play_smoothsnake_japanesegarden_envmusic.wwiseevent].pc_wwisebank",
 						"flag": "5F"
 					}
 				}

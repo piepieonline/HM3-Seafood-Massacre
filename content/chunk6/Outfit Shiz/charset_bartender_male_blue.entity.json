@@ -46,7 +46,7 @@
 				"m_Outfit": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"resource": "0024F1CAAB79A762",
+						"resource": "[assembly:/_pro/characters/templates/workers/service.template?/outfit_bartender_male_blue_actor_v0.entitytemplate].pc_entitytemplate",
 						"flag": "9F"
 					}
 				}
