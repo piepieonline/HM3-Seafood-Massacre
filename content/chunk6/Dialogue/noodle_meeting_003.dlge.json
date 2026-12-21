@@ -1,0 +1,24 @@
+{
+    "$schema": "https://tonytools.win/schemas/dlge.schema.json",
+    "hash": "[assembly:/localization/hitman6/conversations/wet/noodle/noodle_meeting_003.sweetdialogitem].pc_dialogevent",
+    "DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+    "CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+    "rootContainer": {
+                "type": "WavFile",
+				"wavName": "dr43041_hushlooparchivistrandom3_rat_hush_m_002",
+				"soundtag": "In-world_Mission_Important",
+				"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/wet/rat/43000_story/dr43041_hushlooparchivistrandom3_rat_hush_m_002.wav].pc_wes",
+				"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/wet/rat/43000_story/dr43041_hushlooparchivistrandom3_rat_hush_m_002.animset].pc_animset",
+				"languages": {
+					"en": "//(0,30)\\\\Fuck you.",
+					"fr": "//(0,30)\\\\Allez vous faire foutre.",
+					"it": "//(0,30)\\\\Vaffanculo.",
+					"de": "//(0,30)\\\\Lecken Sie mich am Arsch.",
+					"es": "//(0,30)\\\\Vete a la mierda.",
+					"ru": "//(0,30)\\\\Иди к черту.",
+					"cn": "//(0,30)\\\\去你的。",
+					"tc": "//(0,30)\\\\去你的。",
+					"jp": "//(0,30)\\\\くたばりな。"
+				}
+    }
+}

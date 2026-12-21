@@ -10,6 +10,10 @@
 		"runtimeID": "00941F88025A1970",
 		"toChunk": 6
 	},{
+		"runtimeID": "00D63F60FD7CA710",
+		"comment": "FFX for custom dialogue",
+		"toChunk": 6
+	},{
 		"runtimeID": "0024F1CAAB79A762",
 		"toChunk": 1
 	},{

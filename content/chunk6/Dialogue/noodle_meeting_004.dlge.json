@@ -1,0 +1,24 @@
+{
+    "$schema": "https://tonytools.win/schemas/dlge.schema.json",
+    "hash": "[assembly:/localization/hitman6/conversations/wet/noodle/noodle_meeting_004.sweetdialogitem].pc_dialogevent",
+    "DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+    "CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+    "rootContainer": {
+                "type": "WavFile",
+				"wavName": "dr43289_testround2random_rat_hush_m_001",
+				"soundtag": "In-world_Mission_Important",
+				"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/wet/rat/43000_story/dr43289_testround2random_rat_hush_m_001.wav].pc_wes",
+				"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/wet/rat/43000_story/dr43289_testround2random_rat_hush_m_001.animset].pc_animset",
+				"languages": {
+					"en": "//(0,30)\\\\Let’s get started.",
+					"fr": "//(0,30)\\\\Commençons.",
+					"it": "//(0,30)\\\\Iniziamo.",
+					"de": "//(0,30)\\\\Fangen wir an.",
+					"es": "//(0,30)\\\\Empecemos.",
+					"ru": "//(0,30)\\\\Что ж, к делу.",
+					"cn": "//(0,30)\\\\我们开始吧。",
+					"tc": "//(0,30)\\\\開始吧。",
+					"jp": "//(0,30)\\\\さあ、始めよう。"
+				}
+    }
+}

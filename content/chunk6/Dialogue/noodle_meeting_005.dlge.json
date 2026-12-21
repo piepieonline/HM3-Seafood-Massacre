@@ -1,0 +1,24 @@
+{
+    "$schema": "https://tonytools.win/schemas/dlge.schema.json",
+    "hash": "[assembly:/localization/hitman6/conversations/wet/noodle/noodle_meeting_005.sweetdialogitem].pc_dialogevent",
+    "DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+    "CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+    "rootContainer": {
+                "type": "WavFile",
+				"wavName": "dr43209_vrdist_hushfixingsetup_rat_hush_m_003",
+				"soundtag": "In-world_Mission_Important",
+				"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/wet/rat/43000_story/dr43209_vrdist_hushfixingsetup_rat_hush_m_003.wav].pc_wes",
+				"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/wet/rat/43000_story/dr43209_vrdist_hushfixingsetup_rat_hush_m_003.animset].pc_animset",
+				"languages": {
+					"en": "//(0,4.54908)\\\\I’ve got to find some time to train these idiots better.//(4.54908,34.54908)\\\\It’s absolutely exhausting having to come down here all the time.",
+					"fr": "//(0,4.7)\\\\Je vais prendre le temps de former ces idiots, je crois.//(4.7,34.7)\\\\Descendre ici tous les quatre matins est tellement épuisant...",
+					"it": "//(0,4.705)\\\\Devo trovare il tempo di insegnare a questi idioti come si fa.//(4.705,34.705)\\\\È veramente estenuante dover continuare a scendere quaggiù.",
+					"de": "//(0,4.682883)\\\\Ich muss die Zeit finden, diese Idioten besser auszubilden.//(4.682883,34.68288)\\\\Es laugt mich so aus, andauernd hier runterkommen zu müssen.",
+					"es": "//(0,4.5)\\\\A ver si saco un momento para educar mejor a esos idiotas.//(4.5,34.5)\\\\Es agotador tener que pasarse la vida viniendo aquí abajo.",
+					"ru": "//(0,1.592393)\\\\Надо все-таки найти время,//(1.592393,4.933)\\\\чтобы научить этих кретинов уму-разуму.//(4.933,34.933)\\\\А то надоело мне вечно всё за ними ремонтировать.",
+					"cn": "//(0,30)\\\\我得花点时间好好训练这群白痴。总是得下来真是烦死人了。",
+					"tc": "//(0,30)\\\\我們得找個時間好好訓練這些白癡，一直下來這裡真是累人。",
+					"jp": "//(0,4.5)\\\\バカどもを教育する時間を見つけないとな。//(4.5,34.5)\\\\事あるごとにここへ来るのは無駄だ。"
+				}
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "$schema": "https://tonytools.win/schemas/dlge.schema.json",
+    "hash": "[assembly:/localization/hitman6/conversations/wet/noodle/noodle_cleanhands_001.sweetdialogitem].pc_dialogevent",
+    "DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+    "CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+    "rootContainer": {
+        "type": "WavFile",
+        "wavName": "dr3294_basementsecurityisajoke_bdygrd02_002",
+        "soundtag": "In-world_Mission_Normal",
+        "defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/wet/noodle/noodle_cleanhands_001.wav].pc_wes",
+        "defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/paris/3000_fashion/3000_story/dr3294_basementsecurityisajoke_bdygrd02_002.animset].pc_animset",
+        "languages": {
+    "en": "I like to talk business with clean hands, will you excuse me?",
+    "fr": "J'aime parler affaires les mains propres, veuillez m'excuser.",
+    "it": "Mi piace parlare di affari con le mani pulite, volete scusarmi?",
+    "de": "Ich bespreche Geschäfte am liebsten mit sauberen Händen. Würden Sie mich entschuldigen?",
+    "es": "Me gusta hablar de negocios con las manos limpias, ¿me disculpa?",
+    "ru": "Я предпочитаю вести дела с чистыми руками. Прошу меня извинить.",
+    "cn": "我喜欢在双手干净的时候谈生意，请允许我失陪。",
+    "tc": "我喜歡在雙手乾淨的時候談生意，請允許我失陪。",
+    "jp": "私は手を汚さずに商談をするのが好きです。失礼してもよろしいでしょうか？"
+}
+    }
+}

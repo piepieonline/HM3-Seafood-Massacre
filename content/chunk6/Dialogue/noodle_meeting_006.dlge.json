@@ -1,0 +1,24 @@
+{
+    "$schema": "https://tonytools.win/schemas/dlge.schema.json",
+    "hash": "[assembly:/localization/hitman6/conversations/wet/noodle/noodle_meeting_006.sweetdialogitem].pc_dialogevent",
+    "DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+    "CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+    "rootContainer": {
+                "type": "WavFile",
+				"wavName": "dr43209_vrdist_hushfixingsetup_rat_hush_m_001",
+				"soundtag": "In-world_Mission_Important",
+				"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/wet/rat/43000_story/dr43209_vrdist_hushfixingsetup_rat_hush_m_001.wav].pc_wes",
+				"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/wet/rat/43000_story/dr43209_vrdist_hushfixingsetup_rat_hush_m_001.animset].pc_animset",
+				"languages": {
+					"en": "//(0,3)\\\\All right, time to fix this thing.//(5,7)\\\\We need a better system.//(7,37)\\\\I can’t keep coming down here... Ridiculous!",
+					"fr": "//(0,5.15)\\\\Allez, on répare...//(5.15,35.15)\\\\Il nous faut vraiment un meilleur système. Je ne peux pas passer mon temps à descendre ici.",
+					"it": "//(0,2.355)\\\\Ok, è ora di sistemare questo affare.//(5.26,35.26)\\\\Ci serve un sistema migliore. Non posso continuare a scendere quaggiù... È ridicolo!",
+					"de": "//(0,5.114785)\\\\Alles klar. Es wird Zeit, das zu reparieren.//(5.114785,35.11478)\\\\Wir brauchen ein besseres System. Ich kann nicht dauernd hier runterkommen ... Lächerlich!",
+					"es": "//(0,2.6)\\\\Vale, arreglemos el chisme este.//(5.4,7.3)\\\\Habría que cambiar todo el sistema.//(7.3,9.9)\\\\No puedo pasarme la vida bajando aquí...//(9.9,39.9)\\\\¡Es absurdo!",
+					"ru": "//(0,2)\\\\Ладно, сейчас я все починю.//(5.2,7.1)\\\\Но нам нужна система получше.//(7.1,37.1)\\\\Надоело каждый раз сюда бегать. Ужас просто!",
+					"cn": "//(0,7)\\\\好了，该修好这东西了。我们需要更好的系统。//(7,37)\\\\总不能一出问题我就下来吧......简直荒唐！",
+					"tc": "//(0,5.2)\\\\好了，該去修好這東西了。//(5.2,35.2)\\\\我們需要更好的系統。我不能老是下來這裡......太扯了！",
+					"jp": "//(0,2.097)\\\\さて、直すとするか。//(5.3,35.3)\\\\作業体制を見直さなければ。事あるごとに降りて来るわけにはいかない... バカげている！"
+				}
+    }
+}
