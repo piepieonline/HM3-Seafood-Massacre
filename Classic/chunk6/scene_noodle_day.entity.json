@@ -105,6 +105,85 @@
 		{
 			"entities": [
 				{
+					"ref": "abcd3caa15d6a29f",
+					"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_noodle.brick].pc_entitytype"
+				},
+				{
+					"ref": "abcd48f1c60f78cb",
+					"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_noodle.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 8 }
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "abcd2b378fdc5ce7",
+					"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_noodle.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 6 }
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "abcd4d9db4fdc701",
+					"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_noodle.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 9 }
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "abcdbd04a9ff424d",
+					"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_noodle.brick].pc_entitytype"
+				},
+				{
+					"ref": "abcd9e0dc486d695",
+					"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_noodle.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 5 }
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "abcdba75fae49278",
+					"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_noodle.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitCharset": { "type": "int32", "value": 0 },
+				"m_nOutfitVariation": { "type": "int32", "value": 7 }
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "abcd2dc906e0b4ab",
+					"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_noodle.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_nOutfitCharset": { "type": "int32", "value": 0 }
+			}
+		},
+		{
+			"entities": [
+				{
 					"ref": "abcd5adc464b47d5",
 					"externalScene": "[assembly:/_pro/scenes/missions/wet/scenario_noodle.brick].pc_entitytype"
 				}

@@ -110,8 +110,8 @@
 		"ddb033fe58cab5af": {
 			"parent": "28f2abc8f9824aec",
 			"name": "CHARSET_RedDragon",
-			"factory": "0007D9A3A121CFBC",
-			"blueprint": "00BCD3F0CCFDA5AF"
+			"factory": "[assembly:/_pro/characters/templates/rat/char_rat_unique.template?/charset_reddragon.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/rat/char_rat_unique.template?/charset_reddragon.entitytemplate].pc_entityblueprint"
 		},
 		"61d2f820f6c8dcd6": {
 			"parent": "28f2abc8f9824aec",
