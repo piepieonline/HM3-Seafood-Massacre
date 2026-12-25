@@ -1,5 +1,5 @@
 {
-    "version": "1.2.0",
-    "changelog": "- Now uses vanilla Chongqing brick, cutting down on file size and potential errors and compatibility issues\n- Classic Soundtrack: Combat music should trigger more consistently\n- Completes translations for remaining languages\n- Peacock Plugin should no longer display out of date warning (Thanks, Luka)",
-    "url": "https://github.com/piepieonline/HM3-Seafood-Massacre/releases/download/1.2.0/Chongqing.Noodle.Massacre.1.2.0.zip"
+    "version": "1.2.1",
+    "changelog": "REQUIRES SMF3 AND ACCENT OVERHAUL MOD\n- Classic Soundtrack: Combat music should trigger more consistently\n- New Sublocation for mission (Challenges not available in Peacock)\n- Backend changes to remove possible issues",
+    "url": "https://github.com/piepieonline/HM3-Seafood-Massacre/releases/download/1.2.1/Chongqing.Noodle.Massacre.1.2.1.zip"
 }
